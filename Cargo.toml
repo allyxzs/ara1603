@@ -1,0 +1,18 @@
+[package]
+name = "ara1603"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1603 pH Scale Notebook - household pH explorer, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1603"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1603"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
